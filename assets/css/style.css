@@ -1966,6 +1966,11 @@ section {
   margin: 18px 0 4px 0;
 }
 
+.paradise-signup .signup-privacy a {
+  color: #6a9a32;
+  font-weight: 600;
+}
+
 .footer-legal {
   margin-top: 8px;
 }
