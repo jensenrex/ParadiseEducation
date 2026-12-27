@@ -1933,6 +1933,21 @@ section {
   color: #c0392b;
 }
 
+.paradise-signup .signup-consent label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.paradise-signup .signup-consent input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-top: 3px;
+  flex: 0 0 auto;
+}
+
 .paradise-signup .button {
   background: #8fc04e;
   border: 0;
